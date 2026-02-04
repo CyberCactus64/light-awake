@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="LightAwake.vcxproj" Id="e6f4eeda-c8f5-443e-b9a3-615cb3a3785f" />
+</Solution>
