@@ -1,41 +1,53 @@
-# Prerequisites
-*.d
+# folders to exclude
+.vs/
+Debug/
+Release/
+x64/Debug/
+x64/Release/
+LightAlwaysOnTop/
+[Bb]in/
+[Oo]bj/
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
 
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
+# files to exclude
+*.exe
+*.out
+*.app
+*.dwo
 *.so
 *.dylib
 *.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
 *.lai
 *.la
 *.a
 *.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
+*.gch
+*.pch
+*.pdb
+*.obj
+*.slo
+*.lo
+*.o
+*.d
+*.ilk
+*.idb
+*.exp
+*.res
+*.aps
+*.sdf
+*.opensdf
+*.VC.db
+*.opendb
+*.cachefile
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.log
+*.lastbuildstate
+*.vssscc
+*.vspscc
+*.tmp
+*.bak
+*.swp
+*.DS_Store
